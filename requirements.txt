@@ -1,0 +1,13 @@
+matplotlib
+numpy==1.19.5
+notebook
+tensorflow-addons==0.13.0
+tensorflow-model-optimization
+tensorflow==2.5.0
+
+fastapi==0.68.0
+uvicorn==0.15.0
+
+pillow
+typing_extensions==3.7.4.3
+python-multipart
